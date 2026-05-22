@@ -1,4 +1,4 @@
-// Copy this file to securityConfig.js and customize for your environment
+//  securityConfig.js
 module.exports = {
   passwordPolicy: {
     minLength: 12,
