@@ -125,6 +125,15 @@ Secure ingestion, authentication, rate limiting
            │
            ▼
 ┌─────────────────────┐
+│  Secure Validation  |
+│ &Sanitazation Layer |
+│  • URL Validation   |       
+│  • Protocol Checks  |      
+│  • Input Sanitazation    
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
 │  AI engine analyzes:│
 │  • Content          │
 │  • Behavior         │
