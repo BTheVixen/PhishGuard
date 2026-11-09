@@ -1,4 +1,4 @@
-#  PhishGuard AI
+#  VixenShield AI
 
 Real-Time AI-Powered Phishing Detection & Response System
 
@@ -26,7 +26,7 @@ Current phishing protection systems have critical gaps:
 
 **Result:** Credential theft, malware infections, financial fraud, and operational disruption
 
-## Solution – PhishGuard AI
+## Solution – VixenShield AI
 
 PhishGuard is an AI-powered real-time phishing defence system that:
 
